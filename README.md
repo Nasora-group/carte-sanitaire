@@ -10,6 +10,14 @@ Carte interactive construite à partir du fichier HTML initial de Dakar, en cons
 - Les contours des 14 régions sont intégrés directement dans `index.html` : la géométrie de la carte nationale ne dépend pas d'un appel API externe.
 - Les points complémentaires des structures de santé sont récupérés en ligne depuis OpenStreetMap via Overpass. Leur chargement nécessite une connexion et peut être indisponible temporairement.
 
+## Fonctions
+
+- Recherche d’une structure par nom, type, commune ou région.
+- Sous-onglets pour les départements de Dakar.
+- Export CSV de la vue affichée (coordonnées non disponibles pour les structures de Dakar issues du fichier initial).
+- Données OpenStreetMap gardées 7 jours dans le navigateur, avec bouton d’actualisation.
+- Les points situés à plus d’environ 3 km des contours régionaux sont écartés ; les doublons proches de même nom et de même type sont fusionnés.
+
 ## Utilisation
 
 - Dépôt : https://github.com/Nasora-group/carte-sanitaire
